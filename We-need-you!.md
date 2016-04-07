@@ -1,4 +1,3 @@
-# We need you!
 
 Maintaining this framework asks a lot of time and effort.
 Something I don't always have.
